@@ -4,8 +4,6 @@
 
 PaperStory Research Slides 是一个社区维护的 Agent Skill。它先梳理论文的研究问题、研究缺口、方法设计、实验验证和结论，再形成内容大纲、逐页安排与演示文稿。它的目标不是把论文小节机械搬到幻灯片上，而是帮助听众沿着清楚的论证顺序理解研究工作。
 
-> 本项目不是 GitHub 官方产品，也未获 GitHub 官方背书。
-
 ## 核心特点
 
 - **逻辑先于排版：** 先整理研究论证链和页面间的递进关系，再制作页面。
@@ -33,6 +31,10 @@ skills/paperstory-research-ppt/
 ```
 
 将该目录复制到客户端的 Skills 文件夹后，向 Agent 提出论文汇报任务，并说明论文文件、汇报时长、目标页数、受众和语言。未指定页数时默认 13 页。
+操作之后生成的是这样的样式，生成之后可以直接用于日常的科研论文汇报：
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7e78f610-7f48-4615-8464-9379ab8917a8" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7cacd55c-b299-45f6-818c-9f4756e6e2f0" />
+
 
 ## 使用示例
 
